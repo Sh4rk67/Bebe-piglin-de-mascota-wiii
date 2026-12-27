@@ -1,10 +1,10 @@
 {
-  "format_version": "1.10.0",
+  "format_version": "1.19.0",
   "minecraft:client_entity": {
     "description": {
       "identifier": "custom:piglin_pet",
       "materials": {
-        "default": "piglin"
+        "default": "entity_alphatest"
       },
       "textures": {
         "default": "textures/entity/piglin/piglin"
@@ -21,9 +21,7 @@
         ]
       },
       "render_controllers": [
-        {
-          "controller.render.piglin_pet": "1.0"
-        }
+        "controller.render.piglin_pet"
       ],
       "spawn_egg": {
         "texture": "spawn_egg",
