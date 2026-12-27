@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Baby Piglin Pet RP",
+    "description": "Textura y modelo oficial para el Baby Piglin mascota",
+    "uuid": "9e4d3b2c-85e6-4f7a-b2c3-4d5e6f7a8b01",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "9e4d3b2c-85e6-4f7a-b2c3-4d5e6f7a8b02",
+      "version": [1, 0, 0]
+    }
+  ]
+}
