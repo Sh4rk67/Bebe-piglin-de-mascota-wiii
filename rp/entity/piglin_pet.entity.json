@@ -12,25 +12,23 @@
       "geometry": {
         "default": "geometry.piglin"
       },
-      "animations": {
-        "move": "animation.piglin.move",
-        "bob": "animation.humanoid.bob",
-        "humanoid_big_head": "animation.humanoid.big_head"
-      },
       "scripts": {
-        "scale": "0.55",
+        "pre_animation": [
+          "variable.tcos0 = 0;"
+        ],
         "animate": [
-          "move",
-          "bob",
-          "humanoid_big_head"
+          "walk"
         ]
+      },
+      "animations": {
+        "walk": "animation.piglin.move"
       },
       "render_controllers": [
         "controller.render.piglin"
       ],
       "spawn_egg": {
-        "base_color": "#993D3D",
-        "overlay_color": "#F9F3A4"
+        "texture": "spawn_egg",
+        "texture_index": 0
       }
     }
   }
