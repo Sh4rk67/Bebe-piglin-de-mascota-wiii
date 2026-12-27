@@ -24,7 +24,7 @@
         "walk": "animation.piglin.move"
       },
       "render_controllers": [
-        "controller.render.piglin"
+        "controller.render.default"
       ],
       "spawn_egg": {
         "texture": "spawn_egg",
