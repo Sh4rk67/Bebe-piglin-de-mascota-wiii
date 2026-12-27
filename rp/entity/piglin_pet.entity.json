@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "custom:piglin_pet",
+      "materials": {
+        "default": "piglin"
+      },
+      "textures": {
+        "default": "textures/entity/piglin/piglin"
+      },
+      "geometry": {
+        "default": "geometry.piglin"
+      },
+      "animations": {
+        "move": "animation.piglin.move",
+        "bob": "animation.humanoid.bob",
+        "humanoid_big_head": "animation.humanoid.big_head"
+      },
+      "scripts": {
+        "scale": "0.55",
+        "animate": [
+          "move",
+          "bob",
+          "humanoid_big_head"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.piglin"
+      ],
+      "spawn_egg": {
+        "base_color": "#993D3D",
+        "overlay_color": "#F9F3A4"
+      }
+    }
+  }
+}
