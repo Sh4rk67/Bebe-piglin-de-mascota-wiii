@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Baby Piglin Pet BP",
+    "description": "Piglin bebe mascota domesticable con oro y sin zombificacion",
+    "uuid": "8f3c2a1b-94d5-4e6f-a1b2-3c4d5e6f7a01",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "8f3c2a1b-94d5-4e6f-a1b2-3c4d5e6f7a02",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "9e4d3b2c-85e6-4f7a-b2c3-4d5e6f7a8b01",
+      "version": [1, 0, 0]
+    }
+  ]
+}
