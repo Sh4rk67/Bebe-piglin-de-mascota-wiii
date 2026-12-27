@@ -13,9 +13,6 @@
         "default": "geometry.piglin"
       },
       "scripts": {
-        "pre_animation": [
-          "variable.tcos0 = 0;"
-        ],
         "animate": [
           "walk"
         ]
