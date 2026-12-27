@@ -12,16 +12,18 @@
       "geometry": {
         "default": "geometry.piglin"
       },
+      "animations": {
+        "walk": "animation.piglin.move"
+      },
       "scripts": {
         "animate": [
           "walk"
         ]
       },
-      "animations": {
-        "walk": "animation.piglin.move"
-      },
       "render_controllers": [
-        "controller.render.piglin_pet"
+        {
+          "controller.render.piglin_pet": "1.0"
+        }
       ],
       "spawn_egg": {
         "texture": "spawn_egg",
